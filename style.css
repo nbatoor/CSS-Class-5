@@ -1,0 +1,33 @@
+#demo
+{
+    background-color: blue;
+     margin:10px; 
+     margin-left:200px;
+     border: 2px solid rgb(0, 255, 38);
+}
+#demo2
+{
+    background-color: aqua;
+    border: 3px double rgb(255, 0, 0);
+    padding: 50px;
+    padding-top: 80px;
+}
+#demo3
+{
+    background-color: blueviolet;
+    margin: 40px;
+    padding: 20px;
+    border: 2px solid rgb(237, 8, 8);
+    width: 200px;
+    border-radius: 50%;
+}
+#le
+{
+    width: 150px;
+    float: left;
+}
+#ri
+{
+    width: 100px;
+    float: right;
+}
